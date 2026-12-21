@@ -1,5 +1,13 @@
 # @mirasen/license-gate
 
+## 1.0.7
+
+### Patch Changes
+
+- 3072629: dependabot: dependency updates for PR #51
+- 96ec220: dependabot: dependency updates for PR #53
+- d5f0d6d: dependabot: dependency updates for PR #54
+
 ## 1.0.6
 
 ### Patch Changes
